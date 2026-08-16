@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Adaptive AI Mentor",
+  "description": "A learning-first coding mentor that gives calibrated hints on supported LeetCode problems.",
+  "version": "0.1.0",
+  "minimum_chrome_version": "114",
+  "permissions": ["storage"],
+  "host_permissions": ["https://leetcode.com/*", "https://www.leetcode.com/*"],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/problems/*", "https://www.leetcode.com/problems/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Adaptive AI Mentor"
+  }
+}
+

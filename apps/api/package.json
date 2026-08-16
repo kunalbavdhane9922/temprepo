@@ -1,0 +1,16 @@
+{
+  "name": "@adaptive-mentor/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "pnpm build && node --watch dist/server.js",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@adaptive-mentor/contracts": "workspace:*",
+    "@adaptive-mentor/core": "workspace:*"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "adaptive-ai-mentor",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.16.0",
+  "engines": {
+    "node": ">=24.14.0 <25",
+    "pnpm": ">=11.16.0 <12"
+  },
+  "scripts": {
+    "build": "pnpm typecheck && pnpm --filter @adaptive-mentor/extension build",
+    "typecheck": "tsc -b --pretty false && pnpm --filter @adaptive-mentor/extension typecheck",
+    "test": "pnpm build && pnpm --filter @adaptive-mentor/core test && pnpm --filter @adaptive-mentor/extension test",
+    "ci": "pnpm typecheck && pnpm test",
+    "dev:api": "pnpm --filter @adaptive-mentor/api dev",
+    "dev:extension": "pnpm --filter @adaptive-mentor/extension dev"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.36",
+    "@types/node": "^24.10.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.0"
+  }
+}

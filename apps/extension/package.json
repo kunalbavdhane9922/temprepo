@@ -1,0 +1,16 @@
+{
+  "name": "@adaptive-mentor/extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node scripts/test.mjs"
+  },
+  "dependencies": {
+    "@adaptive-mentor/contracts": "workspace:*",
+    "@adaptive-mentor/core": "workspace:*"
+  }
+}
